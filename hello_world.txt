@@ -1,2 +1,3 @@
 hello world
 this is a wonderfull day to learn some command line shell commands
+change the config to commit
